@@ -39,19 +39,19 @@ document.addEventListener('mousemove', (event) => {
 
 // Button click handlers
 document.getElementById('facebook-button').addEventListener('click', () => {
-    window.location.href = 'https://www.facebook.com/share/1C3fPY9UWw/';
+    window.location.href = 'https://www.facebook.com/share/1ELu4jZBCy/';
 });
 
 document.getElementById('tiktok-button').addEventListener('click', () => {
-    window.location.href = 'https://www.tiktok.com/@1k.mxr?_t=ZS-8v1MBlzPr5W&_r=1';
+    window.location.href = 'https://www.tiktok.com/@sherif.el0';
 });
 
 document.getElementById('instagram-button').addEventListener('click', () => {
-    window.location.href = 'https://www.instagram.com/mohamed.7sh?igsh=MThpNmJ3cDhqNGIwaw==';
+    window.location.href = 'https://www.instagram.com/mohamed.7sh/';
 });
 
 document.getElementById('whatsapp-button').addEventListener('click', () => {
-    window.location.href = 'https://wa.me/message/AF6XYIOMZLUFA1';
+    window.location.href = 'https://wa.me/201203634101';
 });
 
 // Animation
