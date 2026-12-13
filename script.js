@@ -47,7 +47,7 @@ document.getElementById('tiktok-button').addEventListener('click', () => {
 });
 
 document.getElementById('instagram-button').addEventListener('click', () => {
-    window.location.href = 'https://www.instagram.com/mohamed.7sh/';
+    window.location.href = 'https://www.instagram.com/m_sherif22/';
 });
 
 document.getElementById('whatsapp-button').addEventListener('click', () => {
